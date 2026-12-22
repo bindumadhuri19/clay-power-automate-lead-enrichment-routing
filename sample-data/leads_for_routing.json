@@ -1,0 +1,322 @@
+[
+ {
+  "company_name": "Company 011",
+  "contact_name": "Harper Allen",
+  "Band": "Hot",
+  "Total_Score": 87,
+  "Demo Email": "harper.allen@company011.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With plans to expand into a new region and 41 open roles, Company 011 may need enterprise talent support in the next 90 days to support its growth.",
+  "Reason": "Hot - Large fintech scale, regional expansion and 41 open roles support fit, but Salesloft does not establish integration readiness and a Head of Sales is an indirect buyer. | Why now: With plans to expand into a new region and 41 open roles, Company 011 may need enterprise talent support in the next 90 days to support its growth."
+ },
+ {
+  "company_name": "Company 007",
+  "contact_name": "Parker Rao",
+  "Band": "Hot",
+  "Total_Score": 85,
+  "Demo Email": "parker.rao@company007.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a sales leadership change and 46 open roles, Company 007 may need enterprise talent support in the next 90 days to support its hiring needs.",
+  "Reason": "Hot - Professional services, substantial scale, 46 openings, and established sales technology support good fit, but global contractor needs are unverified and the Marketing VP is not a direct workforce stakeholder. | Why now: With a sales leadership change and 46 open roles, Company 007 may need enterprise talent support in the next 90 days to support its hiring needs."
+ },
+ {
+  "company_name": "Company 006",
+  "contact_name": "Priya Adams",
+  "Band": "Hot",
+  "Total_Score": 85,
+  "Demo Email": "priya.adams@company006.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new VP of Marketing and 44 open roles, Company 006 may need both marketing and enterprise talent support in the next 90 days.",
+  "Reason": "Hot - Large manufacturing workforce, 44 open roles, Dynamics 365, and a VP Operations contact support good fit, but global contractor needs are unconfirmed. | Why now: With a new VP of Marketing and 44 open roles, Company 006 may need both marketing and enterprise talent support in the next 90 days."
+ },
+ {
+  "company_name": "Company 046",
+  "contact_name": "Jules Wilson",
+  "Band": "Hot",
+  "Total_Score": 82,
+  "Demo Email": "jules.wilson@company046.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With remote workforce growth and 31 open roles, Company 046 may need enterprise talent support in the next 90 days to support hiring across its distributed team.",
+  "Reason": "Hot - Its scale, remote-workforce growth, active hiring, and relevant VP Operations contact indicate good fit, though no contractor-specific need is stated. | Why now: With remote workforce growth and 31 open roles, Company 046 may need enterprise talent support in the next 90 days to support hiring across its distributed team."
+ },
+ {
+  "company_name": "Company 038",
+  "contact_name": "Jules Nelson",
+  "Band": "Hot",
+  "Total_Score": 82,
+  "Demo Email": "jules.nelson@company038.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With plans to expand to a new region and 17 open roles, Company 038 may need enterprise talent support in the next 90 days to help address its hiring needs.",
+  "Reason": "Hot - A large fintech expanding into a new region with active hiring is a good fit for global workforce compliance, while Outreach and Clearbit suggest integration readiness, though a VP in Sales is not the primary buyer. | Why now: With plans to expand to a new region and 17 open roles, Company 038 may need enterprise talent support in the next 90 days to help address its hiring needs."
+ },
+ {
+  "company_name": "Company 032",
+  "contact_name": "Blair Miller",
+  "Band": "Hot",
+  "Total_Score": 80,
+  "Demo Email": "blair.miller@company032.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With plans to expand into a new region and 40 open roles, Company 032 may need enterprise talent support in the next 90 days to help manage hiring alongside its expansion.",
+  "Reason": "Hot - Manufacturing, regional expansion and 40 open roles support a good fit at 51\u2013200 employees, though Salesforce offers only a limited integration signal and the Marketing Director is not a core buyer. | Why now: With plans to expand into a new region and 40 open roles, Company 032 may need enterprise talent support in the next 90 days to help manage hiring alongside its expansion."
+ },
+ {
+  "company_name": "Company 004",
+  "contact_name": "Reese Torres",
+  "Band": "Hot",
+  "Total_Score": 80,
+  "Demo Email": "reese.torres@company004.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new office opening and 29 open roles, Company 004 may need enterprise talent support in the next 90 days to help meet its hiring needs.",
+  "Reason": "Hot - Large scale, healthcare compliance relevance, office expansion, active hiring, and a People/Talent manager support good fit, though global contractor needs and workforce integration readiness are unverified. | Why now: With a new office opening and 29 open roles, Company 004 may need enterprise talent support in the next 90 days to help meet its hiring needs."
+ },
+ {
+  "company_name": "Company 045",
+  "contact_name": "Vikram White",
+  "Band": "Hot",
+  "Total_Score": 80,
+  "Demo Email": "vikram.white@company045.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With an operations hiring surge and 41 open roles, Company 045 may need enterprise talent support in the next 90 days to manage its substantial hiring demand.",
+  "Reason": "Hot - Large energy workforce, an operations hiring surge and established business systems support fit, but global contractor needs are unverified and the Revenue Operations contact is less directly relevant. | Why now: With an operations hiring surge and 41 open roles, Company 045 may need enterprise talent support in the next 90 days to manage its substantial hiring demand."
+ },
+ {
+  "company_name": "Company 018",
+  "contact_name": "Divya Scott",
+  "Band": "Hot",
+  "Total_Score": 77,
+  "Demo Email": "divya.scott@company018.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a recent funding round and 16 open roles, Company 018 may need enterprise talent support in the next 90 days to support hiring as it grows.",
+  "Reason": "Hot - Manufacturing scale, recent funding, 16 openings, and an established SaaS stack support fit, but the C-level Revenue Operations contact is indirect and global contractor needs are unconfirmed. | Why now: With a recent funding round and 16 open roles, Company 018 may need enterprise talent support in the next 90 days to support hiring as it grows."
+ },
+ {
+  "company_name": "Company 035",
+  "contact_name": "Priya Nair",
+  "Band": "Hot",
+  "Total_Score": 77,
+  "Demo Email": "priya.nair@company035.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a hiring surge in operations and 44 open roles, Company 035 may need enterprise talent support in the next 90 days to keep pace with recruiting demand.",
+  "Reason": "Hot - Manufacturing and a 44-role operations hiring surge suggest strong workforce-management relevance, though global contractor needs and HR-system integration readiness are not established. | Why now: With a hiring surge in operations and 44 open roles, Company 035 may need enterprise talent support in the next 90 days to keep pace with recruiting demand."
+ },
+ {
+  "company_name": "Company 033",
+  "contact_name": "Noel Nair",
+  "Band": "Hot",
+  "Total_Score": 76,
+  "Demo Email": "noel.nair@company033.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a hiring surge in operations and 47 open roles, Company 033 may need enterprise talent support in the next 90 days to manage hiring demand.",
+  "Reason": "Hot - Manufacturing, 51\u2013200 employees, strong operations hiring, and Dynamics 365 support fit, but the Marketing contact is less relevant and global contractor needs are unverified. | Why now: With a hiring surge in operations and 47 open roles, Company 033 may need enterprise talent support in the next 90 days to manage hiring demand."
+ },
+ {
+  "company_name": "Company 034",
+  "contact_name": "Reese Young",
+  "Band": "Hot",
+  "Total_Score": 76,
+  "Demo Email": "reese.young@company034.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new regional expansion and 19 open roles, Company 034 may need enterprise talent support in the next 90 days to help fill those openings.",
+  "Reason": "Hot - Its large logistics workforce, $1B+ revenue, regional expansion, and active hiring support good fit, though the marketing contact is not a core buyer for workforce compliance. | Why now: With a new regional expansion and 19 open roles, Company 034 may need enterprise talent support in the next 90 days to help fill those openings."
+ },
+ {
+  "company_name": "Company 019",
+  "contact_name": "Vikram Smith",
+  "Band": "Hot",
+  "Total_Score": 75,
+  "Demo Email": "vikram.smith@company019.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new CRM implementation and 32 open roles, Company 019 may need enterprise talent support in the next 90 days to manage its hiring needs alongside the implementation.",
+  "Reason": "Hot - SaaS scale, active hiring, a new CRM implementation, and a People/Talent director support good fit, though global contractor needs are not established. | Why now: With a new CRM implementation and 32 open roles, Company 019 may need enterprise talent support in the next 90 days to manage its hiring needs alongside the implementation."
+ },
+ {
+  "company_name": "Company 016",
+  "contact_name": "Arjun Young",
+  "Band": "Hot",
+  "Total_Score": 75,
+  "Demo Email": "arjun.young@company016.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a hiring surge in operations and 16 open roles, Company 016 may need enterprise talent support in the next 90 days to manage its hiring needs.",
+  "Reason": "Hot - Large logistics workforce, operations hiring growth, and a Head of Operations contact support good fit, though global contractor needs and integration readiness remain unverified. | Why now: With a hiring surge in operations and 16 open roles, Company 016 may need enterprise talent support in the next 90 days to manage its hiring needs."
+ },
+ {
+  "company_name": "Company 024",
+  "contact_name": "Skyler Patel",
+  "Band": "Hot",
+  "Total_Score": 73,
+  "Demo Email": "skyler.patel@company024.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With expansion into a new region and 35 open roles, Company 024 may need enterprise talent support in the next 90 days to help fill those openings during its growth.",
+  "Reason": "Hot - Professional services growth into a new region, 35 open roles, and a relevant People/Talent leader support a good fit, while the company\u2019s 51\u2013200 employee size and listed systems provide only supporting\u2014not definitive\u2014signals. | Why now: With expansion into a new region and 35 open roles, Company 024 may need enterprise talent support in the next 90 days to help fill those openings during its growth."
+ },
+ {
+  "company_name": "Company 028",
+  "contact_name": "Remy Anderson",
+  "Band": "Hot",
+  "Total_Score": 73,
+  "Demo Email": "remy.anderson@company028.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With expansion into a new region and 27 open roles, Company 028 may need enterprise talent support in the next 90 days to help fill those openings while growing.",
+  "Reason": "Hot - Hospitality workforce needs, regional expansion, and 27 openings support good fit at this size, though Apollo offers limited evidence of integration readiness and Revenue Operations is not the primary compliance buyer. | Why now: With expansion into a new region and 27 open roles, Company 028 may need enterprise talent support in the next 90 days to help fill those openings while growing."
+ },
+ {
+  "company_name": "Company 041",
+  "contact_name": "Sage King",
+  "Band": "Hot",
+  "Total_Score": 72,
+  "Demo Email": "sage.king@company041.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new CRM implementation and 43 open roles, Company 041 may need marketing support for the implementation and enterprise talent support to address its hiring demand in the next 90 days.",
+  "Reason": "Hot - Large logistics workforce, 43 openings, and CRM modernization support good fit and integration readiness, but the Marketing Director is not a core buyer and global contractor needs are unconfirmed. | Why now: With a new CRM implementation and 43 open roles, Company 041 may need marketing support for the implementation and enterprise talent support to address its hiring demand in the next 90 days."
+ },
+ {
+  "company_name": "Company 048",
+  "contact_name": "Arjun Walker",
+  "Band": "Hot",
+  "Total_Score": 71,
+  "Demo Email": "arjun.walker@company048.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With expansion into a new region and 19 open roles, Company 048 may need enterprise talent support in the next 90 days to staff its growth.",
+  "Reason": "Hot - Its large healthcare technology workforce and regional expansion support a strong potential need for workforce and contractor compliance, though the VP Sales contact is not a direct operations buyer. | Why now: With expansion into a new region and 19 open roles, Company 048 may need enterprise talent support in the next 90 days to staff its growth."
+ },
+ {
+  "company_name": "Company 025",
+  "contact_name": "Reese Hall",
+  "Band": "Hot",
+  "Total_Score": 70,
+  "Demo Email": "reese.hall@company025.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a recent funding round and 3 open roles, Company 025 may need enterprise talent support in the next 90 days to support its hiring needs.",
+  "Reason": "Hot - Large scale, recent funding, and a relevant People/Talent VP support good fit, but only three open roles and unverified global contractor needs and integration readiness limit confidence. | Why now: With a recent funding round and 3 open roles, Company 025 may need enterprise talent support in the next 90 days to support its hiring needs."
+ },
+ {
+  "company_name": "Company 015",
+  "contact_name": "Skyler Wilson",
+  "Band": "Hot",
+  "Total_Score": 70,
+  "Demo Email": "skyler.wilson@company015.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new VP of Marketing and 15 open roles, Company 015 may need both marketing and enterprise talent support in the next 90 days as it brings in marketing leadership and fills openings.",
+  "Reason": "Hot - Large scale, energy-sector relevance, and established systems support fit, but 15 openings and a new marketing VP provide limited growth evidence, while the Sales contact is less relevant. | Why now: With a new VP of Marketing and 15 open roles, Company 015 may need both marketing and enterprise talent support in the next 90 days as it brings in marketing leadership and fills openings."
+ },
+ {
+  "company_name": "Company 040",
+  "contact_name": "Tatum Mehta",
+  "Band": "Nurture",
+  "Total_Score": 68,
+  "Demo Email": "tatum.mehta@company040.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With expansion into a new region and 7 open roles, Company 040 may need enterprise talent support in the next 90 days to support its growth.",
+  "Reason": "Nurture - Company size, regional expansion, and an Operations Head support good fit, but seven openings and marketing platforms alone do not establish contractor needs or integration readiness. | Why now: With expansion into a new region and 7 open roles, Company 040 may need enterprise talent support in the next 90 days to support its growth."
+ },
+ {
+  "company_name": "Company 049",
+  "contact_name": "Jordan Thomas",
+  "Band": "Nurture",
+  "Total_Score": 67,
+  "Demo Email": "jordan.thomas@company049.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With M&A integration underway and 28 open roles, Company 049 may need enterprise talent support in the next 90 days to help manage hiring during the integration.",
+  "Reason": "Nurture - Its 1,001\u20135,000 employees, retail workforce, M&A integration, and relevant People/Talent contact make it a good fit, though hiring and sales-tech signals alone do not confirm compliance needs or buying intent. | Why now: With M&A integration underway and 28 open roles, Company 049 may need enterprise talent support in the next 90 days to help manage hiring during the integration."
+ },
+ {
+  "company_name": "Company 005",
+  "contact_name": "Finley Jackson",
+  "Band": "Nurture",
+  "Total_Score": 67,
+  "Demo Email": "finley.jackson@company005.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new product launch and 33 open roles, Company 005 may need marketing support to promote the launch and enterprise talent support to manage hiring in the next 90 days.",
+  "Reason": "Nurture - Its 1,001\u20135,000 employees, professional-services focus, product launch, and People/Talent contact align well, while 33 open roles and Clearbit offer only moderate signals of hiring scale and integration readiness. | Why now: With a new product launch and 33 open roles, Company 005 may need marketing support to promote the launch and enterprise talent support to manage hiring in the next 90 days."
+ },
+ {
+  "company_name": "Company 003",
+  "contact_name": "Kiran Taylor",
+  "Band": "Nurture",
+  "Total_Score": 67,
+  "Demo Email": "kiran.taylor@company003.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a hiring surge in operations and 21 open roles, Company 003 may need enterprise talent support in the next 90 days to support hiring at scale.",
+  "Reason": "Nurture - Company size, operations hiring surge, 21 openings, and Dynamics 365 support good fit, though Revenue Operations is an indirect contact and global contractor needs are unverified. | Why now: With a hiring surge in operations and 21 open roles, Company 003 may need enterprise talent support in the next 90 days to support hiring at scale."
+ },
+ {
+  "company_name": "Company 010",
+  "contact_name": "Wren Scott",
+  "Band": "Nurture",
+  "Total_Score": 66,
+  "Demo Email": "wren.scott@company010.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new product launch and 11 open roles, Company 010 may need both enterprise talent and marketing support in the next 90 days to address hiring needs and promote the launch.",
+  "Reason": "Nurture - Logistics operations, 1,001\u20135,000 employees, a product launch, 11 openings and Dynamics 365 support good fit, but Revenue Operations is an indirect contact and global contractor needs are unverified. | Why now: With a new product launch and 11 open roles, Company 010 may need both enterprise talent and marketing support in the next 90 days to address hiring needs and promote the launch."
+ },
+ {
+  "company_name": "Company 008",
+  "contact_name": "Ananya Nelson",
+  "Band": "Nurture",
+  "Total_Score": 65,
+  "Demo Email": "",
+  "Email Status (Demo)": "Not found (simulated)",
+  "Why_Now": "With a new office opening and 12 open roles, Company 008 may need enterprise talent support in the next 90 days to staff its growth.",
+  "Reason": "Nurture - Large construction workforce and office expansion support good fit, but 12 openings offer limited hiring evidence, marketing tools do not establish integration readiness, and the Marketing Head is not a core buyer. | Why now: With a new office opening and 12 open roles, Company 008 may need enterprise talent support in the next 90 days to staff its growth."
+ },
+ {
+  "company_name": "Company 009",
+  "contact_name": "Quinn Lee",
+  "Band": "Nurture",
+  "Total_Score": 65,
+  "Demo Email": "quinn.lee@company009.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new product launch and 27 open roles, Company 009 may need marketing support to promote the launch and enterprise talent support to address its open roles in the next 90 days.",
+  "Reason": "Nurture - Energy-sector relevance, 27 open roles, a new product launch, and Salesforce support good fit at this size, though global contractor needs are unverified and the Sales Head is not a core buyer. | Why now: With a new product launch and 27 open roles, Company 009 may need marketing support to promote the launch and enterprise talent support to address its open roles in the next 90 days."
+ },
+ {
+  "company_name": "Company 014",
+  "contact_name": "Vikram Nguyen",
+  "Band": "Nurture",
+  "Total_Score": 61,
+  "Demo Email": "vikram.nguyen@company014.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a recent funding round and 9 open roles, Company 014 may need enterprise talent support in the next 90 days to help fill those openings.",
+  "Reason": "Nurture - Recent funding, active hiring, and a C-level People/Talent contact support fit, though the employee range is modest and no global contractor need is confirmed. | Why now: With a recent funding round and 9 open roles, Company 014 may need enterprise talent support in the next 90 days to help fill those openings."
+ },
+ {
+  "company_name": "Company 021",
+  "contact_name": "Micah Scott",
+  "Band": "Nurture",
+  "Total_Score": 61,
+  "Demo Email": "micah.scott@company021.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a new CRM implementation and 35 open roles, Company 021 may need marketing support for the implementation and enterprise talent support to address its hiring needs in the next 90 days.",
+  "Reason": "Nurture - Its 201\u2013500 employees, hospitality workforce, 35 open roles, new CRM implementation, and People/Talent contact indicate good potential and integration readiness, though buying intent is unconfirmed. | Why now: With a new CRM implementation and 35 open roles, Company 021 may need marketing support for the implementation and enterprise talent support to address its hiring needs in the next 90 days."
+ },
+ {
+  "company_name": "Company 050",
+  "contact_name": "Marley Wright",
+  "Band": "Nurture",
+  "Total_Score": 59,
+  "Demo Email": "marley.wright@company050.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a hiring surge in operations and 20 open roles, Company 050 may need enterprise talent support in the next 90 days to help address its hiring needs.",
+  "Reason": "Nurture - SaaS size and strong hiring support a good fit, but Marketo does not establish integration readiness, and the Sales Manager contact and unverified global contractor needs limit confidence. | Why now: With a hiring surge in operations and 20 open roles, Company 050 may need enterprise talent support in the next 90 days to help address its hiring needs."
+ },
+ {
+  "company_name": "Company 020",
+  "contact_name": "Tatum Carter",
+  "Band": "Nurture",
+  "Total_Score": 58,
+  "Demo Email": "tatum.carter@company020.example.com",
+  "Email Status (Demo)": "Verified (simulated)",
+  "Why_Now": "With a sales leadership change and 11 open roles, Company 020 may need enterprise talent support in the next 90 days to help address its staffing needs during the transition.",
+  "Reason": "Nurture - Hospitality workforce needs, 501\u20131,000 employees, 11 openings, established business systems, and a Head-level People/Talent contact support good fit, though global contractor exposure is unconfirmed. | Why now: With a sales leadership change and 11 open roles, Company 020 may need enterprise talent support in the next 90 days to help address its staffing needs during the transition."
+ },
+ {
+  "company_name": "Company 043",
+  "contact_name": "Morgan Johnson",
+  "Band": "Nurture",
+  "Total_Score": 45,
+  "Demo Email": "",
+  "Email Status (Demo)": "Not found (simulated)",
+  "Why_Now": "With a seasonal hiring peak and 6 open roles, Company 043 may need enterprise talent support in the next 90 days to help manage hiring demand.",
+  "Reason": "Nurture - Large healthcare technology workforce, seasonal hiring, and a senior Operations contact support good fit, but six openings and marketing tools do not establish global contractor needs or integration readiness. | Why now: With a seasonal hiring peak and 6 open roles, Company 043 may need enterprise talent support in the next 90 days to help manage hiring demand."
+ }
+]
