@@ -1,9 +1,6 @@
 # GTM Lead Enrichment, Scoring & Routing — Clay + Power Automate
 
-**By Bindu Madhuri Chalasani** · Irving, Texas
-Portfolio: https://bindu-portfolio-nu.vercel.app · LinkedIn: https://www.linkedin.com/in/bindu-madhuri-chalasani/
-
-> **Honest framing:** This is a portfolio build (December 2026) on sample data. The 50 accounts are anonymized (Company 001–050) and the 30 demo emails are simulated (`@companyXXX.example.com`, labeled "Verified (simulated)") — they are not verified real addresses. It demonstrates the design and logic I would run in production; it is not a claim of production Clay experience.
+> **Honest framing:** This is a portfolio build on sample data. The 50 accounts are anonymized (Company 001–050) and the 30 demo emails are simulated (`@companyXXX.example.com`, labeled "Verified (simulated)") — they are not verified real addresses. It demonstrates the design and logic I would run in production; it is not a claim of production Clay experience.
 
 ## The problem
 
