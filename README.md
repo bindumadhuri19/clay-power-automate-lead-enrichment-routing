@@ -124,7 +124,7 @@ Tested happy and failure paths, not just the success case ([docs/qa-test-cases.m
 - Qualified + high score + email → Hot alert sent.
 - Qualified but below Hot threshold → Nurture, counted, no alert.
 - Qualified but **no email** (Company 008, Company 043) → stays Nurture, counted as exception.
-- High score but **Gate false** (Company 044, score 73) → Reject; score never overrides fit.
+- Gate false → Reject and not scored (Company 044 scores 0); enrichment credits are never spent on poor-fit companies.
 - Gate threshold tuned 3 → 4 after testing showed 3 passed almost everything.
 - Nothing silently dies: every lead lands in a band, and exceptions are counted in the digest.
 
